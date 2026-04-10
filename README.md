@@ -3,10 +3,10 @@
 Proyecto final del módulo de JavaScript.
 
 ## Repositorio de GitHub
-https://github.com/TU-USUARIO/TU-REPOSITORIO
+https://github.com/MaxDarastrix/trabajo-final-javascript
 
 ## GitHub Pages
-https://TU-USUARIO.github.io/TU-REPOSITORIO
+https://maxdarastrix.github.io/trabajo-final-javascript/
 
 ## Descripción
 Sitio web de una cafetería ficticia basado en Cafetería La Veleta.

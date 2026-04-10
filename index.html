@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafetería La Veleta | Inicio</title>
+  <meta name="description" content="Cafetería La Veleta en Torrevieja. Desayunos, brunch, bocadillos y postres caseros.">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="topbar">
+      <div class="container topbar-content">
+        <p>📍 Torrevieja, Alicante</p>
+        <p>📞 Consultar en local</p>
+        <p>⏰ 08:30 - 17:00</p>
+      </div>
+    </div>
+
+    <div class="container nav-wrapper">
+      <a class="brand" href="index.html">
+        <img src="images/logo.png" alt="Logo de Cafetería La Veleta" class="brand-logo">
+        <div class="brand-text">
+          <span class="brand-subtitle">Cafetería</span>
+          <span class="brand-title">La Veleta</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Abrir menú">☰</button>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a class="nav-link active" href="index.html">Inicio</a></li>
+          <li><a class="nav-link" href="galeria.html">Galería</a></li>
+          <li><a class="nav-link" href="presupuesto.html">Presupuesto</a></li>
+          <li><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Café · Desayunos · Brunch · Dulces caseros</p>
+          <h1>Bienvenido a <span>La Veleta</span></h1>
+          <p class="hero-text">
+            Un espacio acogedor en Torrevieja donde disfrutar de desayunos completos,
+            bocadillos, postres caseros y un ambiente cercano.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="galeria.html">Ver galería</a>
+            <a class="btn btn-secondary" href="presupuesto.html">Pedir presupuesto</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <img src="images/foto1.png" alt="Producto de Cafetería La Veleta" class="hero-image">
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Sobre nosotros</p>
+          <h2>Una cafetería hecha para disfrutar sin prisa</h2>
+          <p>
+            En La Veleta apostamos por un trato cercano, comida cuidada y una carta variada
+            para desayunar, comer o merendar en un espacio cómodo y familiar.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <h3>Desayunos completos</h3>
+            <p>Tostadas, café, bollería y combinaciones para empezar el día con energía.</p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Comida informal</h3>
+            <p>Bocadillos, sandwiches, ensaladas y opciones saladas para cualquier hora.</p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Postres caseros</h3>
+            <p>Tartas, brownies, crepes y dulces para terminar con un toque especial.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-accent">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Nuestros destacados</p>
+          <h2>Lo más pedido en La Veleta</h2>
+        </div>
+
+        <div class="menu-preview-grid">
+          <article class="menu-preview-card">
+            <span class="price-tag">Desde 2,50 €</span>
+            <h3>Desayunos</h3>
+            <p>Café, tostadas, croissants y combinaciones para empezar bien la mañana.</p>
+          </article>
+
+          <article class="menu-preview-card">
+            <span class="price-tag">Desde 5,50 €</span>
+            <h3>Bocadillos</h3>
+            <p>Opciones clásicas y especiales, perfectas para una comida rápida y sabrosa.</p>
+          </article>
+
+          <article class="menu-preview-card">
+            <span class="price-tag">Desde 3,20 €</span>
+            <h3>Postres</h3>
+            <p>Dulces caseros, tartas y crepes para cualquier momento del día.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Novedades</p>
+          <h2>Noticias de la cafetería</h2>
+          <p>Esta sección se carga desde un archivo JSON externo, como pide el trabajo.</p>
+        </div>
+
+        <div id="noticias" class="news-grid">
+          <article class="news-card">
+            <h3>Cargando noticias...</h3>
+            <p>Espera un momento.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-pets">
+      <div class="container pets-banner">
+        <div class="pets-icon">🐾</div>
+        <div class="pets-copy">
+          <p class="section-kicker">Pet friendly</p>
+          <h2>¡Tus peludos también son bienvenidos!</h2>
+          <p>
+            Queremos que disfrutes de tu visita en buena compañía. En La Veleta
+            también hay espacio para las mascotas.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2 class="footer-title">Cafetería La Veleta</h2>
+        <p>C. Claudio Tolomeo, 03185 · Torrevieja</p>
+        <p>Teléfono disponible en local</p>
+        <p>laveleta@email.com</p>
+      </div>
+
+      <div>
+        <h2 class="footer-title">Redes sociales</h2>
+        <ul class="footer-list">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">TikTok</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="footer-title">Información legal</h2>
+        <ul class="footer-list">
+          <li><a href="#">Aviso legal</a></li>
+          <li><a href="#">Política de privacidad</a></li>
+          <li><a href="#">Política de cookies</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 Cafetería La Veleta. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

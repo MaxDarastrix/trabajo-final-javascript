@@ -1,0 +1,17 @@
+[
+  {
+    "titulo": "Nuevo menú de desayunos",
+    "descripcion": "La Veleta amplía su carta con nuevas combinaciones de tostadas, café y zumos.",
+    "fecha": "2026-04-01"
+  },
+  {
+    "titulo": "Postres caseros cada semana",
+    "descripcion": "Cada semana incorporamos nuevas tartas y dulces para sorprender a nuestros clientes.",
+    "fecha": "2026-04-04"
+  },
+  {
+    "titulo": "Espacio pet friendly",
+    "descripcion": "En nuestra cafetería tus mascotas también son bienvenidas para disfrutar contigo.",
+    "fecha": "2026-04-07"
+  }
+]

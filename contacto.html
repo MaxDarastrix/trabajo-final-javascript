@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafetería La Veleta | Contacto</title>
+  <meta name="description" content="Ubicación y contacto de Cafetería La Veleta en Torrevieja.">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+  <script src="js/script.js" defer></script>
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js" defer></script>
+  <script defer>
+    document.addEventListener("DOMContentLoaded", function () {
+      const mapa = L.map("map").setView([37.9619864, -0.7048657], 16);
+
+      L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        attribution: "&copy; OpenStreetMap"
+      }).addTo(mapa);
+
+      const empresa = [37.9619864, -0.7048657];
+      const cliente = [37.96245, -0.70610];
+
+      L.marker(empresa).addTo(mapa).bindPopup("Cafetería La Veleta").openPopup();
+      L.marker(cliente).addTo(mapa).bindPopup("Punto de referencia del cliente");
+
+      L.polyline([cliente, empresa], {
+        color: "#c86b1f",
+        weight: 5
+      }).addTo(mapa);
+    });
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="topbar">
+      <div class="container topbar-content">
+        <p>📍 Torrevieja, Alicante</p>
+        <p>📞 Consultar en local</p>
+        <p>⏰ 08:30 - 17:00</p>
+      </div>
+    </div>
+
+    <div class="container nav-wrapper">
+      <a class="brand" href="index.html">
+        <img src="images/logo.png" alt="Logo de Cafetería La Veleta" class="brand-logo">
+        <div class="brand-text">
+          <span class="brand-subtitle">Cafetería</span>
+          <span class="brand-title">La Veleta</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Abrir menú">☰</button>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Inicio</a></li>
+          <li><a class="nav-link" href="galeria.html">Galería</a></li>
+          <li><a class="nav-link" href="presupuesto.html">Presupuesto</a></li>
+          <li><a class="nav-link active" href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" class="contact-page">
+    <section class="container">
+      <div class="section-heading">
+        <p class="section-kicker">Contacto</p>
+        <h1>Ven a visitarnos</h1>
+        <p>Mapa dinámico con la ubicación real de Cafetería La Veleta en Torrevieja.</p>
+      </div>
+
+      <div class="contact-grid">
+        <article class="contact-card">
+          <h2>Datos de contacto</h2>
+          <ul class="contact-list">
+            <li><strong>Nombre:</strong> Cafetería La Veleta</li>
+            <li><strong>Dirección:</strong> C. Claudio Tolomeo, 03185 Torrevieja, Alicante</li>
+            <li><strong>Teléfono:</strong> Consultar en local</li>
+            <li><strong>Email:</strong> laveleta@email.com</li>
+            <li><strong>Horario:</strong> 08:30 - 17:00</li>
+          </ul>
+        </article>
+
+        <div id="map" aria-label="Mapa de Cafetería La Veleta"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2 class="footer-title">Cafetería La Veleta</h2>
+        <p>C. Claudio Tolomeo, 03185 · Torrevieja</p>
+        <p>Teléfono disponible en local</p>
+        <p>laveleta@email.com</p>
+      </div>
+
+      <div>
+        <h2 class="footer-title">Redes sociales</h2>
+        <ul class="footer-list">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">TikTok</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="footer-title">Información legal</h2>
+        <ul class="footer-list">
+          <li><a href="#">Aviso legal</a></li>
+          <li><a href="#">Política de privacidad</a></li>
+          <li><a href="#">Política de cookies</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 Cafetería La Veleta. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
